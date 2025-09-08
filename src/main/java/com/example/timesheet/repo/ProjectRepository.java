@@ -1,0 +1,1 @@
+package com.example.timesheet.repo; import org.springframework.data.jpa.repository.JpaRepository; import com.example.timesheet.domain.Project; public interface ProjectRepository extends JpaRepository<Project, Long>{}
